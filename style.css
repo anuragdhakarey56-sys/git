@@ -1,0 +1,406 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  font-family: "gilroy";
+  overscroll-behavior: auto;
+  /* optional, but frequently recommended: */
+  -webkit-font-smoothing: antialiased;
+  width: 100%;
+  height: 100%;
+  background-color: rgb(255, 255, 255);
+}
+
+#main {
+  height: 100vh;
+  width: 100%;
+}
+
+#nav {
+  z-index: 10;
+  top: 0;
+  background-color: rgb(255, 255, 255);
+  position: fixed;
+  background-repeat: repeat;
+  height: 80px;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* From Uiverse.io by ErzenXz */
+.input {
+  margin-left: 40px;
+  margin-top: 15px;
+  width: 100%;
+  max-width: 220px;
+  height: 55px;
+  padding: 12px;
+  border-radius: 12px;
+  border: 1.5px solid rgb(255, 255, 255);
+  outline: none;
+  transition: all 0.3s cubic-bezier(0.19, 1, 0.22, 1);
+  font-size: 1.1vw;
+}
+
+.input:active {
+  transform: scale(0.95);
+}
+
+#img-1 {
+  z-index: 9;
+  position: relative;
+  margin-top: 20px;
+  height: 50px;
+}
+
+#boxes {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  font-family: "gilroy";
+  padding: 30px;
+  cursor: pointer;
+}
+
+#boxes p:hover {
+  color: red;
+}
+
+#hero {
+  height: 400px;
+  width: 100%;
+  margin-top: 20px;
+}
+
+#hero img {
+  position: relative;
+  height: 400px;
+  width: 100%;
+  padding-left: 8%;
+  padding-right: 8%;
+  display: flex;
+  justify-content: center;
+  cursor: pointer;
+}
+
+#delivery-part {
+  font-family: "gilroy";
+  position: absolute;
+  height: 100px;
+  width: 80%;
+  margin-left: 10%;
+  display: flex;
+  justify-content: space-evenly;
+  background-color: #FFFFFF;
+  margin-top: -35px;
+}
+#delivery-part h4{
+  padding-top: 50px;
+  text-transform: uppercase;
+  word-spacing: 1.5px;
+  font-size: 1vw;
+}
+#delivery-part p{
+  color: #9999A9;
+  font-weight: 500;
+}
+#page-2{
+  height: 100vh;
+  width: 100%;
+}
+#img-div{
+  width: 100%;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-self: center;
+  margin-top: 110px;
+  padding-left: 120px;
+  gap: 20px;
+}
+#img-div img{
+  height: 275px;
+  width: 275px;
+  cursor: pointer;
+}
+#img-div img:hover{
+  height: 290px;
+  width: 290px;
+  transition: all 0.2s ease-in-out;
+}
+#headline{
+  font-family: "gilroy";
+  display: flex;
+  align-items: center;
+  height: 30px;
+  width: 100%;
+  padding-left: 20px;
+  font-weight: 500;
+  font-size: 1.4vw;
+  justify-content: space-evenly;
+}
+#new-arrivals{
+  position: relative;
+  margin-top: 90px;
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#new-arrivals{
+  text-transform: capitalize;
+  font-weight: 600;
+}
+#new-arr-2{
+  margin-top: -15px;
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 30px;
+  width: 100%;
+  color: #9999A9;
+  font-weight: 500;
+}
+#men-women{
+  margin-top: 50px;
+  height: 50px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  font-size: 1.2vw;
+  font-weight: 500;
+}
+#men-women h5{
+  font-size: 1.2vw;
+  cursor: pointer;
+  color: #9999A9;
+  font-weight: 500;
+}
+#men-women h5:hover{
+  color: #111;
+  transition: all 0.2s ease-in-out;
+}
+#img-boxes{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  height: 360px;
+  width: 100%;
+  margin-top: 20px;
+  padding-left: 130px;
+}
+#img-boxes img{
+  height: 340px;
+  width: 340px;
+  cursor: pointer;
+}
+#img-boxes img:hover{
+  height: 360px;
+  width: 360px;
+  transition: all 0.2s ease-in-out;
+}
+#page-3{
+  height: 100vh;
+  width: 100%;
+}
+#boxes-name{
+  height: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-right: 60px;
+}
+#boxes-name h3{
+  font-weight: 600;
+  font-size: 1.2vw;
+}
+#prices{
+  padding-right: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  color: #9999A9;
+}
+#explore{
+  margin-top: 60px;
+  height: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#explore h4{
+  font-size: 1vw;
+  font-weight: 600;
+  border-bottom: 1px solid black;
+  padding: 5px;
+}
+#explore h4:hover{
+  color: red;
+  border-bottom: 1px solid red;
+  transition: all 0.2s ease-in-out;
+}
+#seller{
+  margin-top: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+}
+#seller h1{
+  font-size: 2.8vw;
+  font-weight: 600;
+}
+#variety{
+  margin-top: -12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+}
+#variety h4{
+  color: #9999A9;
+  font-weight: 500;
+}
+#men-women-2{
+  margin-top: 15px;
+  height: 50px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 35px;
+  font-size: 1.2vw;
+  font-weight: 500;
+}
+#men-women-2 h5{
+  font-size: 1.2vw;
+  cursor: pointer;
+  color: #9999A9;
+  font-weight: 500;
+}
+#men-women-2 h5:hover{
+  color: #111;
+  transition: all 0.2s ease-in-out;
+}
+#page-4{
+  height: 100vh;
+  width: 100%;
+}
+#img-boxes-1{
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  height: 360px;
+  width: 100%;
+  padding-left: 130px;
+}
+#img-boxes-1 img{
+  height: 340px;
+  width: 340px;
+  cursor: pointer;
+}
+#img-boxes-1 img:hover{
+  height: 360px;
+  width: 360px;
+  transition: all 0.2s ease-in-out;
+}
+#boxes-name-2 {
+  height: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  padding-right: 60px;
+}
+#boxes-name-2 h3{
+  font-weight: 600;
+  font-size: 1.2vw;
+}
+#prices-2{
+  padding-right: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  color: #9999A9;
+}
+#page-5{
+  height: 100vh;
+  width: 100%;
+}
+#explore-1 {
+  margin-top: 60px;
+  height: 30px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+#explore-1 h4{
+  font-size: 1vw;
+  font-weight: 600;
+  border-bottom: 1px solid black;
+  padding: 5px;
+}
+#explore-1 h4:hover{
+  color: red;
+  border-bottom: 1px solid red;
+  transition: all 0.2s ease-in-out;
+}
+#hero-img{
+  margin-top: 40px;
+}
+#hero-img img{
+  height: 90vh;
+  width: 100%;
+}
+#text-div h1{
+  font-size: 7vw;
+  color: #ABABAB;
+  font-weight: 500;
+  padding-left: 120px;
+  padding-top: 40px;
+}
+#page-6{
+  height: 100vh;
+  width: 100%;
+}
+#img-container{
+  height: 280px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+#img-container img-1{
+  height: 161.29px;
+  width: 210px;
+}
+#img-container img-2{
+  height: 262.29px;
+  width: 210px;
+}
+#img-container img-3{
+  height: 210px;
+  width: 210px;
+}
+#img-container img-4{
+  height: 210px;
+  width: 210px;
+}
+#img-container img-5{
+  height: 280px;
+  width: 210px;
+}
